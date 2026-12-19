@@ -9,9 +9,11 @@ const bitter = Bitter({
   display: "swap",
 });
 
+// Work Sans is a variable font, so we load the full weight range
+// instead of listing weights. Listing weights made Google return
+// font URLs that Turbopack's production build can't parse.
 const workSans = Work_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
   variable: "--font-work-sans",
   display: "swap",
 });
@@ -24,7 +26,7 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "Mike Robbins — Developer & Housing Case Manager",
+  title: "Mike Robbins — Full Stack Java Developer",
   description: "Portfolio and case files: projects, writing, and the work behind them.",
 };
 
