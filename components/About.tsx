@@ -3,7 +3,7 @@ export default function About() {
     <section id="about" className="px-6 py-24">
       <div className="mx-auto max-w-5xl">
         <p className="mb-2 text-xs font-semibold uppercase tracking-[0.28em] text-moss">
-          Section 03
+          Section 04
         </p>
         <h2 className="text-4xl font-bold text-ink sm:text-5xl">About Me</h2>
 
@@ -38,7 +38,7 @@ export default function About() {
             Skills &amp; Technologies
           </h3>
           <div className="mt-4 flex flex-wrap gap-2">
-            {['Python', 'TypeScript', 'React', 'Next.js', 'Node.js', 'Tailwind CSS', 'Git'].map(
+            {['Java', 'Spring Boot', 'SQL', 'PostgreSQL', 'MongoDB', 'TypeScript', 'React', 'Next.js', 'Node.js', 'Python', 'Tailwind CSS', 'Git'].map(
               (skill) => (
                 <span
                   key={skill}

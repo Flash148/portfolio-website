@@ -3,7 +3,7 @@ export default function Contact() {
     <section id="contact" className="px-6 py-24">
       <div className="mx-auto max-w-5xl">
         <p className="mb-2 text-xs font-semibold uppercase tracking-[0.28em] text-moss">
-          Section 04
+          Section 05
         </p>
         <h2 className="text-4xl font-bold text-ink sm:text-5xl">Get in Touch</h2>
 

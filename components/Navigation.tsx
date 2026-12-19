@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import { useRouter, usePathname } from 'next/navigation';
 
-const SECTIONS = ['hero', 'projects', 'blog', 'about', 'contact'] as const;
+const SECTIONS = ['hero', 'projects', 'experience', 'blog', 'about', 'contact'] as const;
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -29,7 +29,7 @@ export default function Navigation() {
   useEffect(() => {
     if (!onHome) return;
 
-    const ids = ['hero', 'projects', 'about', 'contact'];
+    const ids = ['hero', 'projects', 'experience', 'about', 'contact'];
     const observer = new IntersectionObserver(
       (entries) => {
         entries

@@ -35,13 +35,15 @@ export default function Hero() {
           </h1>
 
           <p className="mt-4 text-lg text-ink/80 sm:text-xl">
-            Developer 
+            Full Stack Java Developer
           </p>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-ink/75">
-            I build clean, practical software, and I spend my days helping people
-            find stable housing. Both are the same job: understand the situation,
-            cut the noise, and put something that works in front of a person.
+            I build clean, practical software with Java, Spring Boot, and React,
+            currently training full-time at Revature. Before that, I spent years
+            helping people through hard situations. It&apos;s the same job: understand
+            the situation, cut the noise, and put something that works in front of
+            a person.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-4">
