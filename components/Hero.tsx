@@ -35,7 +35,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-4 text-lg text-ink/80 sm:text-xl">
-            Developer &amp; Housing Case Manager
+            Developer 
           </p>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-ink/75">
